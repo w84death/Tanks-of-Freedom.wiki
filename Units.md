@@ -2,6 +2,7 @@
 
 
 ## Land
+By land we understand plain fields and roads.
 
 ### Soldier
 ![Soldier](http://i.imgur.com/vEbDtdz.png)
@@ -29,13 +30,38 @@ Heavy mechanical unit. Very strong. Moves fast on roads.
 ### Truck 
 ![Truck](http://i.imgur.com/E6KrY7C.png)
 
+Planned for [[beta3]]. Transporting soldiers. Expensive but can transport units faster.
+
+- **Unit Price** :
+ - Factory : N/A
+- **Attack** : N/A
+- **Health** : N/A
+- **Action Points** : N/A
+
 ### Land-to-Air
 ![Land-to-Air](http://i.imgur.com/LqZexym.png)
+
+Planned for [[beta3]]. Can only shoot flying units. 
+
+- **Unit Price** :
+ - Factory : N/A
+- **Attack** : N/A
+- **Health** : N/A
+- **Action Points** : N/A
 
 ### Land-to-Land
 ![Land-to-Land](http://i.imgur.com/GEnY65J.png)
 
+Planned for [[beta3]]. Can only shoot land units. Long rage. Slow but powerful.
+
+- **Unit Price** :
+ - Factory : N/A
+- **Attack** : N/A
+- **Health** : N/A
+- **Action Points** : N/A
+
 ## Air
+Units can not fly over other units and buildings.
 
 ### Helicopter
 ![Helicopter](http://i.imgur.com/P8yg7XX.png)
@@ -49,6 +75,22 @@ Heavy mechanical unit. Very strong. Moves fast on roads.
 ### Jet
 ![Jet](http://i.imgur.com/zxHKR1M.png)
 
+Planned for [[beta3]]. Attacks only flying units. Very fast, very powerful and extremely price.
+
+- **Unit Price** :
+ - Factory : N/A
+- **Attack** : N/A
+- **Health** : N/A
+- **Action Points** : N/A
+
 ## Railroads
 
-## Rivers
+### Train
+
+NPC unit planned for [[beta3]]. Transports units on long distance.
+
+## Water
+
+### Boat
+
+Planned for [[beta3]].
