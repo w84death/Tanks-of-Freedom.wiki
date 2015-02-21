@@ -2,7 +2,7 @@
 ![Tanks of Freedom](http://i.imgur.com/RXYSYhp.png)
 ## Indie Turn Based Strategy in Isometric Pixel Art
 
-## TOC
+## Contents
 1. [[Story]]
 1. [[Game modes]]
 1. [[Gameplay idea]]
@@ -13,3 +13,4 @@
 1. [[Campaign]]
 1. [[System requirements]]
 1. [[License]]
+1. [[Roadmap]]
