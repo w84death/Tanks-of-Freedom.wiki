@@ -1,5 +1,6 @@
-# Welcome to the Tanks of Freedom manual
-This is draft 1 for beta 2
+# Tanks of Freedom Manual
+![Tanks of Freedom](http://i.imgur.com/RXYSYhp.png)
+## Indie Turn Based Strategy in Isometric Pixel Art
 
 ## TOC
 1. [[Story]]
