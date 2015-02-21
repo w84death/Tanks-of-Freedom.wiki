@@ -30,7 +30,7 @@ Heavy mechanical unit. Very strong. Moves fast on roads.
 ### Truck 
 ![Truck](http://i.imgur.com/E6KrY7C.png)
 
-Planned for [[beta3]]. Transporting soldiers. Expensive but can transport units faster.
+Planned for [[beta3|roadmap]]. Transporting soldiers. Expensive but can transport units faster.
 
 - **Unit Price** :
  - Factory : N/A
@@ -41,7 +41,7 @@ Planned for [[beta3]]. Transporting soldiers. Expensive but can transport units 
 ### Land-to-Air
 ![Land-to-Air](http://i.imgur.com/LqZexym.png)
 
-Planned for [[beta3]]. Can only shoot flying units. 
+Planned for [[beta3|roadmap]]. Can only shoot flying units. 
 
 - **Unit Price** :
  - Factory : N/A
@@ -75,7 +75,7 @@ Units can not fly over other units and buildings.
 ### Jet
 ![Jet](http://i.imgur.com/zxHKR1M.png)
 
-Planned for [[beta3]]. Attacks only flying units. Very fast, very powerful and extremely price.
+Planned for [[beta3|roadmap]]. Attacks only flying units. Very fast, very powerful and extremely price.
 
 - **Unit Price** :
  - Factory : N/A
@@ -87,10 +87,10 @@ Planned for [[beta3]]. Attacks only flying units. Very fast, very powerful and e
 
 ### Train
 
-NPC unit planned for [[beta3]]. Transports units on long distance.
+NPC unit planned for [[beta3|roadmap]]. Transports units on long distance.
 
 ## Water
 
 ### Boat
 
-Planned for [[beta3]].
+Planned for [[beta3|roadmap]].
