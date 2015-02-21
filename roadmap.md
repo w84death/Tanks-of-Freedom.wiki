@@ -1,0 +1,21 @@
+# Roadmap
+
+- beta2
+ - two teams to fight for
+ - 3 unique units
+ - working battlefield
+ - few working maps
+ - graphics for most of the game (so far)
+ - most of the GUI
+ - working Player vs Player
+ - working AI: Player vs CPU and CPU vs CPU
+- beta3
+ - tutorial map
+ - new units
+ - new maps
+ - destructible terrain
+ - better AI
+- beta4
+ - finished GUI
+ - campaign
+ - multiplayer
