@@ -8,6 +8,8 @@
 1. [[Gameplay idea]]
 1. [[Buildings]]
 1. [[Units]]
+1. [[Terrain types]]
 1. [[Maps]]
+1. [[Campaign]]
 1. [[System requirements]]
 1. [[License]]
