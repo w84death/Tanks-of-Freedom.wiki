@@ -1,7 +1,7 @@
-# Land-to-Air
-![Land-to-Air](http://i.imgur.com/LqZexym.png)
+# Land-to-Land
+![Land-to-Land](http://i.imgur.com/GEnY65J.png)
 
-Planned for [[beta3|roadmap]]. Can only shoot flying units. 
+Planned for [[beta3]]. Can only shoot land units. Long rage. Slow but powerful.
 
 - **Unit Price** :
  - Factory : N/A
