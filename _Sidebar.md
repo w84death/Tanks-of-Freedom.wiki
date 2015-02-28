@@ -1,4 +1,4 @@
-# [[Home]]
+# [[Contents|Home]]
 1. [[Story]]
 1. [[Game modes]]
 1. [[Gameplay idea]]
