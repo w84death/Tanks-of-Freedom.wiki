@@ -1,3 +1,10 @@
 # Land
 
-By land we understand plain fields and roads.
+Land tiles are divided in three categories:
+- roads
+- fields
+- rivers
+Land tiles may also contain impassable terrain:
+- forests
+- civilian buildings
+- walls
