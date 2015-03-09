@@ -7,8 +7,9 @@
  - few working maps
  - graphics for most of the game (so far)
  - most of the GUI
- - working Player vs Player
+ - working Player vs Player on local machine
  - working AI: Player vs CPU and CPU vs CPU
+ - simple tutorial
 - beta3
  - tutorial map
  - new units
@@ -18,4 +19,4 @@
 - beta4
  - finished GUI
  - campaign
- - multiplayer
+ - multiplayer over network
