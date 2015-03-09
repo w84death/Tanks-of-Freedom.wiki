@@ -1,7 +1,9 @@
 # Jet
 ![Jet](http://i.imgur.com/zxHKR1M.png)
 
-Planned for [[beta3|roadmap]]. Attacks only flying units. Very fast, very powerful and extremely price.
+**Currently not in game**
+
+Planned for [[beta3|roadmap]]. Attacks only flying units. Very fast, very powerful and extremely pricy.
 
 - **Unit Price** :
  - Factory : N/A
