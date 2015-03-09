@@ -1,11 +1,7 @@
 # Tank
 ![Tank](http://i.imgur.com/VNXE8U3.png)
 
-Heavy mechanical unit. Very strong. Moves fast on roads.
-
-Strong vs Infantry
-
-Weak vs Air
+Heavy mechanical unit. High damage and armour. Moves faster on roads. Can't attack flying units.
 
 - **Unit Price**
  - Factory : 8
