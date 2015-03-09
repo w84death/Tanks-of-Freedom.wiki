@@ -4,6 +4,7 @@
 1. [[Gameplay idea]]
 1. [[Buildings]]
 1. [[Units]]
+1. [[Terrain]]
 1. [[Maps]]
 1. [[Campaign]]
 1. [[System requirements]]
