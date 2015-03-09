@@ -3,8 +3,9 @@
 Any 64-bit Windows system.
 
 ### Linux
-Ubuntu linux
-Public builds also require:
+Ubuntu linux - tested
+
+Public builds require:
 - libssl.so.1.0.0
 - libcrypto.so.1.0.0
 
