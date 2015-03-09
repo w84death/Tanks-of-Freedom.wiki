@@ -1,3 +1,3 @@
 # Air
 
-Units can not fly over other units and buildings. Think of the game as a board game.
+Currently, flying units can not pass over other units buildings, and other types of obstacles. Think of the game as a board game.
