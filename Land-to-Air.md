@@ -1,7 +1,9 @@
 # Land-to-Air
 ![Land-to-Air](http://i.imgur.com/LqZexym.png)
 
-Planned for [[beta3|roadmap]]. Can only shoot flying units. 
+**Currently not in game**
+
+Planned for [[beta3|roadmap]]. Can only target flying units. 
 
 - **Unit Price** :
  - Factory : N/A
