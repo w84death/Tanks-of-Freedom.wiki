@@ -1,7 +1,6 @@
 # Barracks
 
-Infantry training facility. Lower recruitment cost than in [[HQ]].
+Infantry training facility. Lower recruitment cost than in [[Headquarters]].
 
-**Stats:**
-- can train [[Soldier]] for: 4
+- can train [[Soldier]] for: 6
 - bonus AP: 0
