@@ -3,12 +3,10 @@
 There are different types of buildings in Tanks of Freedom
 
 - Production
- - [[Soldier]]
- - [[Tank]]
- - [[Truck]]
- - [[Land-to-Land]]
- - [[Land-to-Air]]
+ - [[Barracks]]
+ - [[Factory]]
+ - [[Airfield]]
 - Strategic
- - [[Helicopter]]
- - [[Jet]]
+ - [[Headquarters]]
+ - [[Radio Tower]]
 - [[Terrain]]
