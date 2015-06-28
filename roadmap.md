@@ -1,5 +1,16 @@
 # Roadmap
 
+Some plans for upcoming releases. More changes will be documented in the CHANGELOG.md (add link)
+
+- 0.3.6-beta
+ - Redesigned Workshop for mobile
+- 0.3.5-beta
+ - Redesigned Campaign Menu
+ - Redesigned Local Multiplayer
+ - Infinite Demo mode
+
+Older version of the roadmap:
+
 - beta2
  - two teams to fight ✓
  - 3 unique units ✓
