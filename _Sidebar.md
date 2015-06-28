@@ -10,3 +10,4 @@
 1. [[System requirements]]
 1. [[License]]
 1. [[Roadmap]]
+1. [[Releases]]
