@@ -3,7 +3,7 @@
 
 **Currently not in game**
 
-Planned for [[beta3|roadmap]]. Transporting soldiers. Expensive but can transport units faster.
+Planned for future release. Transporting soldiers. Expensive but can transport units faster.
 
 - **Unit Price** :
  - Factory : N/A
