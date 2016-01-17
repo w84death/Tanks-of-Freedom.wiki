@@ -5,4 +5,4 @@
 High-tech communication tower helps with troop management, providing bonus Player AP at the begining of the turn.
 
 - can't train units
-- bonus AP: 3
+- bonus AP: 15
