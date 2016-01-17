@@ -1,7 +1,8 @@
 # Game modes
 
-Currently, there is only one mode of gameplay with posibility for different winning conditions.
+## Campaign
+Campaign mode offers 14 missions agains the AI. You are going to play both Blue and Red sides. Each mission needs to be cleared before next one unlocks. Each mission is won by occupying enemy HQ.
 
-Players can win by:
-- claiming enemy HQ
-- having higher score, when the match reaches turn cap (if set)
+## Skirmish
+Skirmish mode allows players to experience duels with AI, as well as other players, on unique, custom maps. Game ships with a couple of them, and more can be created using built-in map editor.
+Missions in this mode can be won by claiming enemy HQ, or by attaining higher score, if number of turns is capped.
