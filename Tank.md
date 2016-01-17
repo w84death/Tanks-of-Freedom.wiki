@@ -1,7 +1,7 @@
 # Tank
 ![Tank](http://i.imgur.com/VNXE8U3.png)
 
-Heavy mechanical unit. High damage and armour. Moves faster on roads. Can't attack flying units.
+Heavy mechanical unit. High damage and armour. Can't attack flying units.
 
 - **Unit Price**
  - Factory : 50
