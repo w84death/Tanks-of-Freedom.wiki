@@ -7,5 +7,5 @@ This is your main building. The objective of the game is to capture the enemy HQ
 
 HQ can train infantry units, but it is more expensive, than training them at [[Barracks]].
 
-- can train [[Soldier]] for: 8
-- bonus AP: 0
+- can train [[Soldier]] for: 40
+- bonus AP: 20
