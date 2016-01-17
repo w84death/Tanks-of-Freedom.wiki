@@ -7,8 +7,11 @@ Explanation of versioning scheme:
 0.3.4-beta
 
 0 - major version, incremented when the release may be considered a 'new game'
+
 3 - minor version, incremented when big, important functionality is added
+
 4 - iteration, incremented after every iteration
+
 -beta - indication of release type (beta, rc, stable)
 
 ## Testing procedure
