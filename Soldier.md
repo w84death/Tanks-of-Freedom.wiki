@@ -5,8 +5,8 @@
 Basic land unit. Only soldiers can capture strategic buildings. They're weak and slow.
 
 - **Unit Price**
- - HQ : 8
- - Barracks : 4
+ - HQ : 40
+ - Barracks : 25
 - **Attack** : 5
-- **Health** : 8
-- **Action Points** : 8
+- **Health** : 10
+- **Action Points** : 4
