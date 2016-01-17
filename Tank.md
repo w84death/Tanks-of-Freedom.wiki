@@ -4,7 +4,7 @@
 Heavy mechanical unit. High damage and armour. Moves faster on roads. Can't attack flying units.
 
 - **Unit Price**
- - Factory : 8
-- **Attack** : 8
+ - Factory : 50
+- **Attack** : 10
 - **Health** : 15
-- **Action Points** : 8
+- **Action Points** : 6
