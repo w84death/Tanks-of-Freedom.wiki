@@ -5,7 +5,7 @@ Capturing strategic buildings with infantry and proper management of Player AP (
 Issuing orders to units costs player 1 PAP and UAP per attack or movement tile. Current amount of PAP is visible on the bottom of the HUD, and unit UAP is shown on unit card, while unit is selected. Selecting unit also displays action indicators (movement, attack, capture) for actions, that are available. If there isn't enough UAP or PAP, indicator will not show.
 
 Each unit can attack once per turn. It will not, however, end its turn, so a unit may still carry out other actions.
-Capturing buildings can only be done with a Infantry unit. Taking controll of GSM Tower will consume all of units AP, while capturing any other type of building will remove unit entirely.
+Capturing buildings can only be done with a [[Soldier]] unit. Taking controll of [[Radio Tower]] will consume all of units AP, while capturing any other type of building will remove unit entirely.
 
 In battle, the attacker deals damage to the defender. Then, if the defender has not been destroyed, and has at least 1 AP left, it will respond, possibly even killing the attacker. Whether unit will respond or not is shown by shield icon on the unit.
 
