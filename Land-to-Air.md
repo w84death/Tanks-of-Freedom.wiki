@@ -3,7 +3,7 @@
 
 **Currently not in game**
 
-Planned for [[beta3|roadmap]]. Can only target flying units. 
+Planned for future release. Can only target flying units. 
 
 - **Unit Price** :
  - Factory : N/A
