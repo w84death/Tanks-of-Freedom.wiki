@@ -3,7 +3,7 @@
 
 **Currently not in game**
 
-Planned for [[beta3|roadmap]]. Attacks only flying units. Very fast, very powerful and extremely pricy.
+Planned for some future release. Attacks only flying units. Very fast, very powerful and extremely pricy.
 
 - **Unit Price** :
  - Factory : N/A
