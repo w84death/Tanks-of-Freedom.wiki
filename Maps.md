@@ -11,3 +11,5 @@ List of bundled maps:
 - siege1
 - siege2
 - tof_duel1
+
+When Player first registers with online services, a number of skirmish maps is download for use in online multiplayer.
