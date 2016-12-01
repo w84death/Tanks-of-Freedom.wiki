@@ -14,7 +14,4 @@ OSX 10.8 or newest.
 
 ## Mobile
 ### Android
-Minimum screen resolution is 720x400 pixels.
-
-### BlackBerry
-Any BlackBerry device using OS 10
+Screen resolution of 720x400 pixels is recommended.
