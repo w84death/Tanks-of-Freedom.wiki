@@ -14,4 +14,5 @@ There are different types of ground tiles:
   - dirt field
   - roads
   - rivers
+
 All of these tile types are equivalent and have no impact on the game.
