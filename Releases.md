@@ -4,13 +4,15 @@ Tanks of Freedom is currently in beta version.
 
 ## Versioning
 Explanation of versioning scheme:
-0.3.4-beta
+0.3.4.1-beta
 
 0 - major version, incremented when the release may be considered a 'new game'
 
 3 - minor version, incremented when big, important functionality is added
 
 4 - iteration, incremented after every iteration
+
+1 - hotfix version, sometimes after release an critical issue is revealed leading to a hotfix, if this number is ommited, that version does not contain any hotfixes
 
 -beta - indication of release type (beta, rc, stable)
 
