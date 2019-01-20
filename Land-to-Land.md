@@ -3,7 +3,7 @@
 
 **Currently not in game**
 
-Planned for future release. Can only target land units. Long rage. Slow but powerful.
+Planned for future release. Can only target land units. Long range. Slow but powerful.
 
 - **Unit Price** :
  - Factory : N/A
