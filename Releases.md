@@ -1,6 +1,6 @@
 # Releases
 
-Tanks of Freedom is currently in beta version.
+Tanks of Freedom is currently in [**beta version**](https://linkify.me/heigKmL).
 
 ## Versioning
 Explanation of versioning scheme:
