@@ -4,5 +4,5 @@
 
 Infantry training facility. Lower recruitment cost than in [[Headquarters]].
 
-- can train [[Soldier]] for: 25
-- bonus AP: 0
+- Can train [[Soldier]] for: 25
+- Bonus AP: 0
